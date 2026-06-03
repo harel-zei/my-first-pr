@@ -1,22 +1,22 @@
 # My First Project
 
-A simple project to lern about open source contributions.
+A simple project to learn about open source contributions.
 
-## Fetures
+## Features
 
 - Easy to use
-- Well documeted
-- Fast performence
+- Well documented
+- Fast performance
 
-## Getting Startd
+## Getting Started
 
-Clone this repository and run the folowing command:
+Clone this repository and run the following command:
 
 ```
-npm instal
-npm strat
+npm install
+npm start
 ```
 
-## Contributig
+## Contributing
 
-We welcom contributions! Pleese read our guidelines before submiting a PR.
+We welcome contributions! Please read our guidelines before submitting a PR.
